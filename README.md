@@ -6,8 +6,8 @@ The contacts API from Assignment 1, rebuilt with **Express 5** in an MVC-style s
 
 | | |
 |---|---|
-| Full name | Your Full Name |
-| Group | Your Group |
+| Full name | Serekpayev Ali|
+| Group | SE-2530 |
 | Last digit of student ID | 8 |
 | Variant | 8 - Contacts, `/api/contacts`, filter by `group` |
 
